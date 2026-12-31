@@ -1,0 +1,51 @@
+{
+  "key": "CopperBarrelEvents1",
+  "sectionType": "Gallery",
+  "folder": "gallery",
+  "name": "CopperBarrelEvents1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "panels"
+  ],
+  "defaultContent": {
+    "sectionId": "events",
+    "eyebrow": "NIGHTS AT THE BARREL",
+    "title": "EVENTS",
+    "panels": [
+      {
+        "id": "live-music",
+        "title": "Live Music",
+        "image": "assets/images/event-live-music.webp",
+        "hoverImage": "assets/images/event-live-music-hover.webp",
+        "alt": "Live performance at Copper Barrel",
+        "hoverAlt": "Musician playing on stage"
+      },
+      {
+        "id": "dj-nights",
+        "title": "DJ Nights",
+        "image": "assets/images/event-dj-nights.webp",
+        "hoverImage": "assets/images/event-dj-nights-hover.webp",
+        "alt": "DJ mixing on a club night",
+        "hoverAlt": "DJ hands on the decks"
+      },
+      {
+        "id": "tasting",
+        "title": "Tastings",
+        "image": "assets/images/event-tasting.webp",
+        "hoverImage": "assets/images/event-tasting-hover.webp",
+        "alt": "Tasting evening glasses",
+        "hoverAlt": "Guided tasting session"
+      },
+      {
+        "id": "celebrations",
+        "title": "Celebrations",
+        "image": "assets/images/event-celebrations.webp",
+        "hoverImage": "assets/images/event-celebrations-hover.webp",
+        "alt": "Celebration with friends at the bar",
+        "hoverAlt": "Champagne toast"
+      }
+    ]
+  }
+}

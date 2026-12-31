@@ -1,0 +1,66 @@
+{
+  "key": "CopperBarrelAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "CopperBarrelAbout1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "titleLine1",
+    "titleLine2",
+    "tagline",
+    "description",
+    "stats",
+    "cta",
+    "images"
+  ],
+  "defaultContent": {
+    "sectionId": "about",
+    "eyebrow": "ABOUT US",
+    "titleLine1": "CRAFTED POUR",
+    "titleLine2": "BY POUR",
+    "tagline": "Small-batch spirits and house-made syrups since 2012.",
+    "description": "Every Copper Barrel drink is built to order at our long copper counter, pairing classic technique with fresh seasonal ingredients for evenings worth staying late for.",
+    "stats": [
+      {
+        "id": "years-open",
+        "target": 12,
+        "suffix": "+",
+        "line1": "Years",
+        "line2": "Pouring"
+      },
+      {
+        "id": "fresh-juice",
+        "target": 100,
+        "suffix": "%",
+        "line1": "Fresh",
+        "line2": "Juice"
+      },
+      {
+        "id": "signature-serves",
+        "target": 60,
+        "suffix": "+",
+        "line1": "Signature",
+        "line2": "Serves"
+      }
+    ],
+    "cta": {
+      "label": "CONTACT US",
+      "href": "#contact"
+    },
+    "images": {
+      "counter": {
+        "key": "assets/images/about-counter.webp",
+        "alt": "Copper Barrel bar counter lined with bottles"
+      },
+      "bartender": {
+        "key": "assets/images/about-bartender.webp",
+        "alt": "Bartender preparing a drink behind the counter"
+      },
+      "cocktail": {
+        "key": "assets/images/about-cocktail.webp",
+        "alt": "Freshly served house cocktail"
+      }
+    }
+  }
+}

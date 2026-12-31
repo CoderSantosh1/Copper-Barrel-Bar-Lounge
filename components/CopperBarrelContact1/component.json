@@ -1,0 +1,35 @@
+{
+  "key": "CopperBarrelContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "CopperBarrelContact1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "image",
+    "imageAlt",
+    "form"
+  ],
+  "defaultContent": {
+    "sectionId": "contact",
+    "eyebrow": "RESERVATIONS",
+    "title": "CONTACT",
+    "image": "assets/images/contact-lounge.webp",
+    "imageAlt": "Copper Barrel Bar & Lounge seating area",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Email",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Date, time and number of guests",
+      "submitLabel": "SEND",
+      "successBadge": "Message Received",
+      "successGreetingPrefix": "Thank you,",
+      "successTextBefore": "Our Copper Barrel team will respond to",
+      "successTextAfter": "shortly.",
+      "resetLabel": "Send Another"
+    }
+  }
+}

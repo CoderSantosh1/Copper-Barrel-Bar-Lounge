@@ -1,0 +1,37 @@
+{
+  "key": "CopperBarrelExperiences1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "CopperBarrelExperiences1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "experiences",
+    "eyebrow": "WHAT WE HOST",
+    "title": "EXPERIENCES",
+    "items": [
+      {
+        "id": "tasting",
+        "title": "TASTING FLIGHTS",
+        "image": "assets/images/service-tasting.webp",
+        "alt": "Guided tasting flight served at the bar"
+      },
+      {
+        "id": "private-party",
+        "title": "PRIVATE PARTIES",
+        "image": "assets/images/service-private-party.webp",
+        "alt": "Friends raising a toast at a private party"
+      },
+      {
+        "id": "live-music",
+        "title": "LIVE MUSIC",
+        "image": "assets/images/service-live-music.webp",
+        "alt": "Live band playing for an evening crowd"
+      }
+    ]
+  }
+}

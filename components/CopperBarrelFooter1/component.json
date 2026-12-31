@@ -1,0 +1,119 @@
+{
+  "key": "CopperBarrelFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "CopperBarrelFooter1",
+  "editorFields": [
+    "logo",
+    "logoAlt",
+    "homeHref",
+    "homeAriaLabel",
+    "description",
+    "socialAriaPrefix",
+    "socialLinks",
+    "exploreTitle",
+    "exploreLinks",
+    "loungeTitle",
+    "loungeLinks",
+    "visitTitle",
+    "copyrightPrefix",
+    "copyrightCompany",
+    "logoImage",
+    "image",
+    "brand"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/copper-barrel-logo.webp",
+    "logoAlt": "Copper Barrel Bar & Lounge",
+    "homeHref": "#home",
+    "homeAriaLabel": "Copper Barrel Bar & Lounge Home",
+    "description": "A neighbourhood bar and lounge serving hand-built cocktails, craft beer and late-night music since 2012.",
+    "socialAriaPrefix": "Copper Barrel",
+    "socialLinks": [
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "href": "https://facebook.com",
+        "icon": "facebook"
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube",
+        "href": "https://youtube.com",
+        "icon": "youtube"
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "href": "https://x.com",
+        "icon": "twitter"
+      }
+    ],
+    "exploreTitle": "Explore",
+    "exploreLinks": [
+      {
+        "id": "footer-home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "footer-about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "footer-signature-drinks",
+        "label": "Signature Drinks",
+        "href": "#signature-drinks"
+      },
+      {
+        "id": "footer-why-us",
+        "label": "Why Us",
+        "href": "#why-us"
+      }
+    ],
+    "loungeTitle": "The Lounge",
+    "loungeLinks": [
+      {
+        "id": "footer-experiences",
+        "label": "Experiences",
+        "href": "#experiences"
+      },
+      {
+        "id": "footer-happy-hour",
+        "label": "Happy Hour",
+        "href": "#happy-hour"
+      },
+      {
+        "id": "footer-events",
+        "label": "Events",
+        "href": "#events"
+      },
+      {
+        "id": "footer-contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "visitTitle": "Visit Us",
+    "copyrightPrefix": "Copyright ©",
+    "copyrightCompany": "Copper Barrel Bar & Lounge. All Rights Reserved.",
+    "designedByPrefix": "Designed by",
+    "designedByName": "Lestow",
+    "designedByHref": "https://lestow.com",
+    "logoImage": "assets/images/copper-barrel-logo.webp",
+    "image": "assets/images/copper-barrel-logo.webp",
+    "brand": {
+      "phone": "+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "fullAddress": "48 Cooper Street, New York, NY 10012, USA"
+    }
+  }
+}

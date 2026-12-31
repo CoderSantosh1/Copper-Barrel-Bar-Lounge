@@ -1,0 +1,27 @@
+{
+  "key": "CopperBarrelHappyHour1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "CopperBarrelHappyHour1",
+  "editorFields": [
+    "sectionId",
+    "title",
+    "tagline",
+    "zoomScale",
+    "image",
+    "imageAlt",
+    "cta"
+  ],
+  "defaultContent": {
+    "sectionId": "happy-hour",
+    "title": "HAPPY HOUR",
+    "tagline": "Daily from 5 PM to 8 PM",
+    "zoomScale": 2.4,
+    "image": "assets/images/banner-happy-hour.webp",
+    "imageAlt": "Cocktails lined up on the bar during happy hour",
+    "cta": {
+      "label": "RESERVE A TABLE",
+      "href": "#contact"
+    }
+  }
+}

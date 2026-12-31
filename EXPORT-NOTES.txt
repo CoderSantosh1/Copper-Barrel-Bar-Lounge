@@ -1,0 +1,8 @@
+Lestow Theme Upload package
+Theme: Copper Barrel Bar & Lounge
+Theme key: copper-barrel-bar-20261231150000
+Category: restaurant-food
+
+Upload:
+ZIP these together and upload at /admin/theme-upload:
+assets/  components/  lib/  content.json  theme.json  EXPORT-NOTES.txt

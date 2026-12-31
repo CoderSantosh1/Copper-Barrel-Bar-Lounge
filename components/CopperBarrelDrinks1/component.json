@@ -1,0 +1,84 @@
+{
+  "key": "CopperBarrelDrinks1",
+  "sectionType": "Showcase",
+  "folder": "showcase",
+  "name": "CopperBarrelDrinks1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "autoPlayMs",
+    "controls",
+    "hoverAltSuffix",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "signature-drinks",
+    "eyebrow": "FROM THE COUNTER",
+    "title": "SIGNATURE DRINKS",
+    "autoPlayMs": 2800,
+    "controls": {
+      "prevAriaLabel": "Previous drink",
+      "nextAriaLabel": "Next drink"
+    },
+    "hoverAltSuffix": "at the bar",
+    "items": [
+      {
+        "id": "barrel-old-fashioned",
+        "name": "Barrel Old Fashioned",
+        "subtitle": "Bourbon, demerara, aromatic bitters",
+        "style": "Stirred Classic",
+        "image": "assets/images/drink-old-fashioned.webp",
+        "hoverImage": "assets/images/drink-old-fashioned-hover.webp"
+      },
+      {
+        "id": "copper-negroni",
+        "name": "Copper Negroni",
+        "subtitle": "Gin, sweet vermouth, bitter orange aperitif",
+        "style": "Aperitivo",
+        "image": "assets/images/drink-negroni.webp",
+        "hoverImage": "assets/images/drink-negroni-hover.webp"
+      },
+      {
+        "id": "midnight-espresso-martini",
+        "name": "Midnight Espresso Martini",
+        "subtitle": "Vodka, cold brew, coffee liqueur",
+        "style": "After Dinner",
+        "image": "assets/images/drink-espresso-martini.webp",
+        "hoverImage": "assets/images/drink-espresso-martini-hover.webp"
+      },
+      {
+        "id": "garden-mojito",
+        "name": "Garden Mojito",
+        "subtitle": "White rum, fresh mint, lime, soda",
+        "style": "Highball",
+        "image": "assets/images/drink-mojito.webp",
+        "hoverImage": "assets/images/drink-mojito-hover.webp"
+      },
+      {
+        "id": "smoked-margarita",
+        "name": "Smoked Margarita",
+        "subtitle": "Tequila, lime, orange liqueur, salt rim",
+        "style": "Sour",
+        "image": "assets/images/drink-margarita.webp",
+        "hoverImage": "assets/images/drink-margarita-hover.webp"
+      },
+      {
+        "id": "house-gin-tonic",
+        "name": "House Gin & Tonic",
+        "subtitle": "Dry gin, tonic, seasonal botanicals",
+        "style": "Long Drink",
+        "image": "assets/images/drink-gin-tonic.webp",
+        "hoverImage": "assets/images/drink-gin-tonic-hover.webp"
+      },
+      {
+        "id": "taproom-craft-ale",
+        "name": "Taproom Craft Ale",
+        "subtitle": "Rotating local brews poured fresh",
+        "style": "On Tap",
+        "image": "assets/images/drink-craft-beer.webp",
+        "hoverImage": "assets/images/drink-craft-beer-hover.webp"
+      }
+    ]
+  }
+}

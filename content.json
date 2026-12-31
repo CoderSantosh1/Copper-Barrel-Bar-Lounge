@@ -1,0 +1,424 @@
+{
+  "sections": {
+    "Header": {
+      "CopperBarrelHeader1": {
+        "logo": "assets/images/copper-barrel-logo.webp",
+        "logoAlt": "Copper Barrel Bar & Lounge",
+        "homeHref": "#home",
+        "homeAriaLabel": "Copper Barrel Bar & Lounge Home",
+        "leftNavAriaLabel": "Primary Left Navigation",
+        "rightNavAriaLabel": "Primary Right Navigation",
+        "mobileNavAriaLabel": "Mobile Navigation Drawer",
+        "openMenuAriaLabel": "Open navigation menu",
+        "closeMenuAriaLabel": "Close navigation menu",
+        "contactCta": {
+          "label": "Contact Us",
+          "href": "#contact"
+        },
+        "navLinks": [
+          {
+            "id": "home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "signature-drinks",
+            "label": "Signature Drinks",
+            "href": "#signature-drinks"
+          },
+          {
+            "id": "why-us",
+            "label": "Why Us",
+            "href": "#why-us"
+          },
+          {
+            "id": "experiences",
+            "label": "Experiences",
+            "href": "#experiences"
+          },
+          {
+            "id": "happy-hour",
+            "label": "Happy Hour",
+            "href": "#happy-hour"
+          },
+          {
+            "id": "events",
+            "label": "Events",
+            "href": "#events"
+          },
+          {
+            "id": "contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "logoImage": "assets/images/copper-barrel-logo.webp",
+        "image": "assets/images/copper-barrel-logo.webp",
+        "scrollToTop": {
+          "ariaLabel": "Scroll back to top"
+        }
+      }
+    },
+    "Hero": {
+      "CopperBarrelHero1": {
+        "sectionId": "home",
+        "ariaLabel": "Copper Barrel Bar & Lounge Showcase",
+        "video": "assets/videos/hero-bar.mp4",
+        "videoType": "video/mp4"
+      }
+    },
+    "About": {
+      "CopperBarrelAbout1": {
+        "sectionId": "about",
+        "eyebrow": "ABOUT US",
+        "titleLine1": "CRAFTED POUR",
+        "titleLine2": "BY POUR",
+        "tagline": "Small-batch spirits and house-made syrups since 2012.",
+        "description": "Every Copper Barrel drink is built to order at our long copper counter, pairing classic technique with fresh seasonal ingredients for evenings worth staying late for.",
+        "stats": [
+          {
+            "id": "years-open",
+            "target": 12,
+            "suffix": "+",
+            "line1": "Years",
+            "line2": "Pouring"
+          },
+          {
+            "id": "fresh-juice",
+            "target": 100,
+            "suffix": "%",
+            "line1": "Fresh",
+            "line2": "Juice"
+          },
+          {
+            "id": "signature-serves",
+            "target": 60,
+            "suffix": "+",
+            "line1": "Signature",
+            "line2": "Serves"
+          }
+        ],
+        "cta": {
+          "label": "CONTACT US",
+          "href": "#contact"
+        },
+        "images": {
+          "counter": {
+            "key": "assets/images/about-counter.webp",
+            "alt": "Copper Barrel bar counter lined with bottles"
+          },
+          "bartender": {
+            "key": "assets/images/about-bartender.webp",
+            "alt": "Bartender preparing a drink behind the counter"
+          },
+          "cocktail": {
+            "key": "assets/images/about-cocktail.webp",
+            "alt": "Freshly served house cocktail"
+          }
+        }
+      }
+    },
+    "Showcase": {
+      "CopperBarrelDrinks1": {
+        "sectionId": "signature-drinks",
+        "eyebrow": "FROM THE COUNTER",
+        "title": "SIGNATURE DRINKS",
+        "autoPlayMs": 2800,
+        "controls": {
+          "prevAriaLabel": "Previous drink",
+          "nextAriaLabel": "Next drink"
+        },
+        "hoverAltSuffix": "at the bar",
+        "items": [
+          {
+            "id": "barrel-old-fashioned",
+            "name": "Barrel Old Fashioned",
+            "subtitle": "Bourbon, demerara, aromatic bitters",
+            "style": "Stirred Classic",
+            "image": "assets/images/drink-old-fashioned.webp",
+            "hoverImage": "assets/images/drink-old-fashioned-hover.webp"
+          },
+          {
+            "id": "copper-negroni",
+            "name": "Copper Negroni",
+            "subtitle": "Gin, sweet vermouth, bitter orange aperitif",
+            "style": "Aperitivo",
+            "image": "assets/images/drink-negroni.webp",
+            "hoverImage": "assets/images/drink-negroni-hover.webp"
+          },
+          {
+            "id": "midnight-espresso-martini",
+            "name": "Midnight Espresso Martini",
+            "subtitle": "Vodka, cold brew, coffee liqueur",
+            "style": "After Dinner",
+            "image": "assets/images/drink-espresso-martini.webp",
+            "hoverImage": "assets/images/drink-espresso-martini-hover.webp"
+          },
+          {
+            "id": "garden-mojito",
+            "name": "Garden Mojito",
+            "subtitle": "White rum, fresh mint, lime, soda",
+            "style": "Highball",
+            "image": "assets/images/drink-mojito.webp",
+            "hoverImage": "assets/images/drink-mojito-hover.webp"
+          },
+          {
+            "id": "smoked-margarita",
+            "name": "Smoked Margarita",
+            "subtitle": "Tequila, lime, orange liqueur, salt rim",
+            "style": "Sour",
+            "image": "assets/images/drink-margarita.webp",
+            "hoverImage": "assets/images/drink-margarita-hover.webp"
+          },
+          {
+            "id": "house-gin-tonic",
+            "name": "House Gin & Tonic",
+            "subtitle": "Dry gin, tonic, seasonal botanicals",
+            "style": "Long Drink",
+            "image": "assets/images/drink-gin-tonic.webp",
+            "hoverImage": "assets/images/drink-gin-tonic-hover.webp"
+          },
+          {
+            "id": "taproom-craft-ale",
+            "name": "Taproom Craft Ale",
+            "subtitle": "Rotating local brews poured fresh",
+            "style": "On Tap",
+            "image": "assets/images/drink-craft-beer.webp",
+            "hoverImage": "assets/images/drink-craft-beer-hover.webp"
+          }
+        ]
+      }
+    },
+    "Why": {
+      "CopperBarrelWhy1": {
+        "sectionId": "why-us",
+        "cards": [
+          {
+            "id": "mixology",
+            "eyebrow": "01 / CRAFT",
+            "title": "MIXOLOGY",
+            "image": "assets/images/why-mixology.webp",
+            "alt": "Bartender finishing a cocktail by hand",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          },
+          {
+            "id": "spirits",
+            "eyebrow": "02 / SELECTION",
+            "title": "FINE SPIRITS",
+            "image": "assets/images/why-spirits.webp",
+            "alt": "Back bar shelves stocked with spirits",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          }
+        ]
+      }
+    },
+    "Services": {
+      "CopperBarrelExperiences1": {
+        "sectionId": "experiences",
+        "eyebrow": "WHAT WE HOST",
+        "title": "EXPERIENCES",
+        "items": [
+          {
+            "id": "tasting",
+            "title": "TASTING FLIGHTS",
+            "image": "assets/images/service-tasting.webp",
+            "alt": "Guided tasting flight served at the bar"
+          },
+          {
+            "id": "private-party",
+            "title": "PRIVATE PARTIES",
+            "image": "assets/images/service-private-party.webp",
+            "alt": "Friends raising a toast at a private party"
+          },
+          {
+            "id": "live-music",
+            "title": "LIVE MUSIC",
+            "image": "assets/images/service-live-music.webp",
+            "alt": "Live band playing for an evening crowd"
+          }
+        ]
+      }
+    },
+    "Banner": {
+      "CopperBarrelHappyHour1": {
+        "sectionId": "happy-hour",
+        "title": "HAPPY HOUR",
+        "tagline": "Daily from 5 PM to 8 PM",
+        "zoomScale": 2.4,
+        "image": "assets/images/banner-happy-hour.webp",
+        "imageAlt": "Cocktails lined up on the bar during happy hour",
+        "cta": {
+          "label": "RESERVE A TABLE",
+          "href": "#contact"
+        }
+      }
+    },
+    "Gallery": {
+      "CopperBarrelEvents1": {
+        "sectionId": "events",
+        "eyebrow": "NIGHTS AT THE BARREL",
+        "title": "EVENTS",
+        "panels": [
+          {
+            "id": "live-music",
+            "title": "Live Music",
+            "image": "assets/images/event-live-music.webp",
+            "hoverImage": "assets/images/event-live-music-hover.webp",
+            "alt": "Live performance at Copper Barrel",
+            "hoverAlt": "Musician playing on stage"
+          },
+          {
+            "id": "dj-nights",
+            "title": "DJ Nights",
+            "image": "assets/images/event-dj-nights.webp",
+            "hoverImage": "assets/images/event-dj-nights-hover.webp",
+            "alt": "DJ mixing on a club night",
+            "hoverAlt": "DJ hands on the decks"
+          },
+          {
+            "id": "tasting",
+            "title": "Tastings",
+            "image": "assets/images/event-tasting.webp",
+            "hoverImage": "assets/images/event-tasting-hover.webp",
+            "alt": "Tasting evening glasses",
+            "hoverAlt": "Guided tasting session"
+          },
+          {
+            "id": "celebrations",
+            "title": "Celebrations",
+            "image": "assets/images/event-celebrations.webp",
+            "hoverImage": "assets/images/event-celebrations-hover.webp",
+            "alt": "Celebration with friends at the bar",
+            "hoverAlt": "Champagne toast"
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "CopperBarrelContact1": {
+        "sectionId": "contact",
+        "eyebrow": "RESERVATIONS",
+        "title": "CONTACT",
+        "image": "assets/images/contact-lounge.webp",
+        "imageAlt": "Copper Barrel Bar & Lounge seating area",
+        "form": {
+          "nameLabel": "Name",
+          "namePlaceholder": "Name",
+          "emailLabel": "Email",
+          "emailPlaceholder": "Email",
+          "messageLabel": "Message",
+          "messagePlaceholder": "Date, time and number of guests",
+          "submitLabel": "SEND",
+          "successBadge": "Message Received",
+          "successGreetingPrefix": "Thank you,",
+          "successTextBefore": "Our Copper Barrel team will respond to",
+          "successTextAfter": "shortly.",
+          "resetLabel": "Send Another"
+        }
+      }
+    },
+    "Footer": {
+      "CopperBarrelFooter1": {
+        "logo": "assets/images/copper-barrel-logo.webp",
+        "logoAlt": "Copper Barrel Bar & Lounge",
+        "homeHref": "#home",
+        "homeAriaLabel": "Copper Barrel Bar & Lounge Home",
+        "description": "A neighbourhood bar and lounge serving hand-built cocktails, craft beer and late-night music since 2012.",
+        "socialAriaPrefix": "Copper Barrel",
+        "socialLinks": [
+          {
+            "id": "instagram",
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "id": "facebook",
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "id": "youtube",
+            "label": "YouTube",
+            "href": "https://youtube.com",
+            "icon": "youtube"
+          },
+          {
+            "id": "twitter",
+            "label": "Twitter",
+            "href": "https://x.com",
+            "icon": "twitter"
+          }
+        ],
+        "exploreTitle": "Explore",
+        "exploreLinks": [
+          {
+            "id": "footer-home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "footer-about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "footer-signature-drinks",
+            "label": "Signature Drinks",
+            "href": "#signature-drinks"
+          },
+          {
+            "id": "footer-why-us",
+            "label": "Why Us",
+            "href": "#why-us"
+          }
+        ],
+        "loungeTitle": "The Lounge",
+        "loungeLinks": [
+          {
+            "id": "footer-experiences",
+            "label": "Experiences",
+            "href": "#experiences"
+          },
+          {
+            "id": "footer-happy-hour",
+            "label": "Happy Hour",
+            "href": "#happy-hour"
+          },
+          {
+            "id": "footer-events",
+            "label": "Events",
+            "href": "#events"
+          },
+          {
+            "id": "footer-contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "visitTitle": "Visit Us",
+        "copyrightPrefix": "Copyright ©",
+        "copyrightCompany": "Copper Barrel Bar & Lounge. All Rights Reserved.",
+        "designedByPrefix": "Designed by",
+        "designedByName": "Lestow",
+        "designedByHref": "https://lestow.com",
+        "logoImage": "assets/images/copper-barrel-logo.webp",
+        "image": "assets/images/copper-barrel-logo.webp",
+        "brand": {
+          "phone": "+10000000000",
+          "email": "info@xyz.com",
+          "emailHref": "mailto:info@xyz.com",
+          "fullAddress": "48 Cooper Street, New York, NY 10012, USA"
+        }
+      }
+    }
+  }
+}

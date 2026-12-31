@@ -1,0 +1,18 @@
+{
+  "key": "CopperBarrelHero1",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "CopperBarrelHero1",
+  "editorFields": [
+    "sectionId",
+    "ariaLabel",
+    "video",
+    "videoType"
+  ],
+  "defaultContent": {
+    "sectionId": "home",
+    "ariaLabel": "Copper Barrel Bar & Lounge Showcase",
+    "video": "assets/videos/hero-bar.mp4",
+    "videoType": "video/mp4"
+  }
+}

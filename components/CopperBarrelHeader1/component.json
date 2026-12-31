@@ -1,0 +1,75 @@
+{
+  "key": "CopperBarrelHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "CopperBarrelHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "homeHref",
+    "contactCta",
+    "navLinks"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/copper-barrel-logo.webp",
+    "logoAlt": "Copper Barrel Bar & Lounge",
+    "homeHref": "#home",
+    "homeAriaLabel": "Copper Barrel Bar & Lounge Home",
+    "leftNavAriaLabel": "Primary Left Navigation",
+    "rightNavAriaLabel": "Primary Right Navigation",
+    "mobileNavAriaLabel": "Mobile Navigation Drawer",
+    "openMenuAriaLabel": "Open navigation menu",
+    "closeMenuAriaLabel": "Close navigation menu",
+    "contactCta": {
+      "label": "Contact Us",
+      "href": "#contact"
+    },
+    "navLinks": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "signature-drinks",
+        "label": "Signature Drinks",
+        "href": "#signature-drinks"
+      },
+      {
+        "id": "why-us",
+        "label": "Why Us",
+        "href": "#why-us"
+      },
+      {
+        "id": "experiences",
+        "label": "Experiences",
+        "href": "#experiences"
+      },
+      {
+        "id": "happy-hour",
+        "label": "Happy Hour",
+        "href": "#happy-hour"
+      },
+      {
+        "id": "events",
+        "label": "Events",
+        "href": "#events"
+      },
+      {
+        "id": "contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "logoImage": "assets/images/copper-barrel-logo.webp",
+    "image": "assets/images/copper-barrel-logo.webp",
+    "scrollToTop": {
+      "ariaLabel": "Scroll back to top"
+    }
+  }
+}

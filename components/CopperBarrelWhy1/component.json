@@ -1,0 +1,33 @@
+{
+  "key": "CopperBarrelWhy1",
+  "sectionType": "Why",
+  "folder": "why",
+  "name": "CopperBarrelWhy1",
+  "editorFields": [
+    "sectionId",
+    "cards"
+  ],
+  "defaultContent": {
+    "sectionId": "why-us",
+    "cards": [
+      {
+        "id": "mixology",
+        "eyebrow": "01 / CRAFT",
+        "title": "MIXOLOGY",
+        "image": "assets/images/why-mixology.webp",
+        "alt": "Bartender finishing a cocktail by hand",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      },
+      {
+        "id": "spirits",
+        "eyebrow": "02 / SELECTION",
+        "title": "FINE SPIRITS",
+        "image": "assets/images/why-spirits.webp",
+        "alt": "Back bar shelves stocked with spirits",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      }
+    ]
+  }
+}
